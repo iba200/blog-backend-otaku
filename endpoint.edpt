@@ -1,0 +1,35 @@
+Voici la liste complète des endpoints de notre API, regroupés par domaine :
+
+1. Authentification (/api/v1/auth/)
+2. Utilisateurs (/api/v1/users/)
+3. Forum (/api/v1/forum/)
+4. Articles (/api/v1/articles/)
+5. Commentaires (/api/v1/comments/)
+Notes importantes :
+Authentification
+
+La plupart des routes en POST/PUT/DELETE nécessitent un token JWT valide
+Utiliser le header : Authorization: Bearer <token>
+Pagination
+
+Les routes de liste supportent la pagination avec ?page= et ?limit=
+Example : /api/v1/articles?page=1&limit=20
+Filtres
+
+Forum : ?category= et ?sort= (recent/hot/views/replies)
+Articles : ?category= et ?tags=
+Comments : ?sort= (recent/popular)
+Formats de réponse
+
+Toutes les routes retournent du JSON
+Les erreurs incluent un message descriptif
+Les listes incluent la pagination : total, pages, current_page
+Codes HTTP
+
+200 : Succès
+201 : Création réussie
+400 : Erreur de requête
+401 : Non authentifié
+403 : Non autorisé
+404 : Non trouvé
+500 : Erreur serveur

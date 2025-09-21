@@ -1,0 +1,17 @@
+-- Utilisateurs avec rangs otakux
+users (id, email, pseudo, avatar_url, rang_otaku, points_xp, bio)
+
+-- Articles de blog
+articles (id, titre, contenu, image_url, auteur_id, categorie, created_at)
+
+-- Forum - catégories
+forum_categories (id, nom, description, icon)
+
+-- Forum - topics
+forum_topics (id, titre, category_id, auteur_id, created_at, views, likes)
+
+-- Forum - messages
+forum_messages (id, topic_id, auteur_id, contenu, created_at)
+
+-- Commentaires articles
+article_comments (id, article_id, auteur_id, contenu, created_at)

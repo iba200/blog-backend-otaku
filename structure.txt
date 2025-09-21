@@ -1,0 +1,48 @@
+STRUCTURE COMPLÈTE DU PROJET :
+
+otaku_forum_backend/
+├── app.py                 # Point d'entrée principal avec factory pattern
+├── run.py                 # Script de démarrage du serveur
+├── config.py              # Configuration centralisée
+├── requirements.txt       # Dépendances Python
+├── .env.example          # Exemple variables d'environnement
+├── .gitignore            # Fichiers à ignorer par Git
+│
+├── models/               # Modèles de données SQLAlchemy
+│   ├── __init__.py      # Importe tous les modèles
+│   ├── user.py          # Modèle utilisateur avec rangs
+│   ├── article.py       # Modèle articles de blog
+│   ├── forum.py         # Modèles forum (topics, replies)
+│   └── comment.py       # Modèles commentaires
+│
+├── api/                 # Routes API organisées par domaine
+│   ├── __init__.py     
+│   ├── auth.py         # Authentification (login/register)
+│   ├── users.py        # CRUD utilisateurs et profils
+│   ├── articles.py     # CRUD articles
+│   ├── forum.py        # CRUD forum topics/replies
+│   └── comments.py     # CRUD commentaires
+│
+├── utils/              # Utilitaires et helpers
+│   ├── __init__.py
+│   ├── decorators.py   # Décorateurs personnalisés
+│   ├── validators.py   # Validation des données
+│   └── helpers.py      # Fonctions utilitaires
+│
+├── migrations/         # Migrations de base de données (auto-généré)
+└── tests/             # Tests unitaires et d'intégration
+    ├── __init__.py
+    ├── test_auth.py
+    ├── test_users.py
+    └── test_articles.py
+
+POURQUOI CETTE STRUCTURE ?
+- Séparation claire des responsabilités (models/api/utils)
+- Évolutivité : facile d'ajouter de nouveaux modules
+- Testabilité : chaque module peut être testé isolément
+- Maintenance : code organisé et facile à retrouver
+
+ALTERNATIVES POSSIBLES :
+- Structure "par feature" : /users/models.py, /users/routes.py
+- Structure Django-like : apps séparées
+- Structure monolithique : tout dans app.py (non recommandé)

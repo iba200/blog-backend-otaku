@@ -1,0 +1,23 @@
+# Kanban Board - Plaintext Format
+
+## To Do
+- [ ] Review and verify app.py configuration
+- [ ] Check run.py for startup and shutdown routines
+- [ ] Set up database models and migrations
+- [ ] Implement authentication and authorization
+- [ ] Write API endpoints for core features
+- [ ] Add logging and error handling
+- [ ] Create unit and integration tests
+
+## In Progress
+- [ ] Refactor existing code for maintainability
+- [ ] Document API endpoints and backend logic
+
+## Done
+- [x] Initial project structure created
+- [x] Git repository initialized
+
+# Instructions:
+# - Move tasks between sections as their status changes.
+# - Mark tasks as done with [x].
+# - Add new tasks as needed.
